@@ -1,0 +1,8 @@
+.git
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+.ipynb_checkpoints
+*.egg-info
+_mount_write_test.txt
+results/_status.txt

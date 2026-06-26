@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Java build output is tracked (bin/) historically; ignore stray artefacts
+*.class.bak
+
+# Transient run artefacts
+_mount_write_test.txt
+results/_status.txt
+
+# OS / editor
+.DS_Store
+*.swp

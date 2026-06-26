@@ -1,0 +1,322 @@
+{
+  "seed": 0,
+  "generations": {
+    "rg": 150,
+    "mc": 150,
+    "ws353": 60,
+    "simlex": 60
+  },
+  "baseline": {
+    "rg": {
+      "n": 65,
+      "pearson": 0.8717,
+      "spearman": 0.7994,
+      "mse": 0.0443,
+      "size": 13,
+      "depth": 6,
+      "runtime_s": 5.9
+    },
+    "mc": {
+      "n": 30,
+      "pearson": 0.8589,
+      "spearman": 0.8033,
+      "mse": 0.1919,
+      "size": 13,
+      "depth": 5,
+      "runtime_s": 3.07
+    },
+    "ws353": {
+      "n": 348,
+      "pearson": 0.4302,
+      "spearman": 0.4069,
+      "mse": 0.3555,
+      "size": 13,
+      "depth": 5,
+      "runtime_s": 11.89
+    },
+    "simlex": {
+      "n": 666,
+      "pearson": 0.6241,
+      "spearman": 0.6038,
+      "mse": 1.2064,
+      "size": 13,
+      "depth": 5,
+      "runtime_s": 24.35
+    }
+  },
+  "formulas": {
+    "rg": {
+      "genes": [
+        4,
+        0,
+        3,
+        2,
+        2,
+        2,
+        1,
+        5,
+        3,
+        4,
+        0,
+        6,
+        4,
+        5,
+        4
+      ],
+      "text": "max(min((((1 + d) * c) * b), d), pow(a, 1))",
+      "latex": "max(min((((1 + d) \\cdot c) \\cdot b), d), {a}^{1})",
+      "python": "max(min((((1 + d) * c) * b), d), (a) ** (1))",
+      "java": "Math.max(Math.min((((1 + d) * c) * b), d), Math.pow(a, 1))",
+      "size": 13,
+      "depth": 6,
+      "operators_used": [
+        "*",
+        "+",
+        "max",
+        "min",
+        "pow"
+      ],
+      "note": "Symbolic core of genes 0-12 (7 operands / 6 operators). Genes 13-14 apply trailing-digit perturbation to the final operand during numeric evaluation."
+    },
+    "mc": {
+      "genes": [
+        3,
+        2,
+        3,
+        4,
+        0,
+        5,
+        2,
+        3,
+        4,
+        0,
+        4,
+        0,
+        3,
+        4,
+        5
+      ],
+      "text": "min(max((d * d), a), (c / ((1 + 1) + d)))",
+      "latex": "min(max((d \\cdot d), a), (c / ((1 + 1) + d)))",
+      "python": "min(max((d * d), a), (c / ((1 + 1) + d)))",
+      "java": "Math.min(Math.max((d * d), a), (c / ((1 + 1) + d)))",
+      "size": 13,
+      "depth": 5,
+      "operators_used": [
+        "*",
+        "+",
+        "/",
+        "max",
+        "min"
+      ],
+      "note": "Symbolic core of genes 0-12 (7 operands / 6 operators). Genes 13-14 apply trailing-digit perturbation to the final operand during numeric evaluation."
+    },
+    "ws353": {
+      "genes": [
+        2,
+        0,
+        3,
+        0,
+        5,
+        4,
+        2,
+        6,
+        1,
+        0,
+        2,
+        6,
+        4,
+        0,
+        5
+      ],
+      "text": "max(((c + d) + 0), pow(pow(c, (b + c)), 1))",
+      "latex": "max(((c + d) + 0), {{c}^{(b + c)}}^{1})",
+      "python": "max(((c + d) + 0), ((c) ** ((b + c))) ** (1))",
+      "java": "Math.max(((c + d) + 0), Math.pow(Math.pow(c, (b + c)), 1))",
+      "size": 13,
+      "depth": 5,
+      "operators_used": [
+        "+",
+        "max",
+        "pow"
+      ],
+      "note": "Symbolic core of genes 0-12 (7 operands / 6 operators). Genes 13-14 apply trailing-digit perturbation to the final operand during numeric evaluation."
+    },
+    "simlex": {
+      "genes": [
+        0,
+        4,
+        6,
+        0,
+        3,
+        0,
+        1,
+        4,
+        6,
+        1,
+        1,
+        2,
+        5,
+        4,
+        1
+      ],
+      "text": "max(max(a, ((0.333 + d) + b)), ((0.333 - b) * 0))",
+      "latex": "max(max(a, ((0.333 + d) + b)), ((0.333 - b) \\cdot 0))",
+      "python": "max(max(a, ((0.333 + d) + b)), ((0.333 - b) * 0))",
+      "java": "Math.max(Math.max(a, ((0.333 + d) + b)), ((0.333 - b) * 0))",
+      "size": 13,
+      "depth": 5,
+      "operators_used": [
+        "*",
+        "+",
+        "-",
+        "max"
+      ],
+      "note": "Symbolic core of genes 0-12 (7 operands / 6 operators). Genes 13-14 apply trailing-digit perturbation to the final operand during numeric evaluation."
+    }
+  },
+  "best_genes": {
+    "rg": [
+      4,
+      0,
+      3,
+      2,
+      2,
+      2,
+      1,
+      5,
+      3,
+      4,
+      0,
+      6,
+      4,
+      5,
+      4
+    ],
+    "mc": [
+      3,
+      2,
+      3,
+      4,
+      0,
+      5,
+      2,
+      3,
+      4,
+      0,
+      4,
+      0,
+      3,
+      4,
+      5
+    ],
+    "ws353": [
+      2,
+      0,
+      3,
+      0,
+      5,
+      4,
+      2,
+      6,
+      1,
+      0,
+      2,
+      6,
+      4,
+      0,
+      5
+    ],
+    "simlex": [
+      0,
+      4,
+      6,
+      0,
+      3,
+      0,
+      1,
+      4,
+      6,
+      1,
+      1,
+      2,
+      5,
+      4,
+      1
+    ]
+  },
+  "cross_corpus_matrix": {
+    "keys": [
+      "rg",
+      "mc",
+      "simlex",
+      "ws353"
+    ],
+    "matrix": [
+      [
+        0.8717,
+        0.8327,
+        0.6036,
+        0.3775
+      ],
+      [
+        0.8669,
+        0.8589,
+        0.594,
+        0.346
+      ],
+      [
+        0.8221,
+        0.7294,
+        0.6241,
+        0.3492
+      ],
+      [
+        0.8158,
+        0.8137,
+        0.5642,
+        0.4302
+      ]
+    ]
+  },
+  "transfer_note": "Per-seed single runs removed; see transfer_multiseed.json for seed-averaged transfer results.",
+  "transfer_multiseed": {
+    "rg->mc": {
+      "source": "rg",
+      "target": "mc",
+      "gens": 120,
+      "n": 10,
+      "mean_gain": 0.0008,
+      "std_gain": 0.0109,
+      "pct_positive": 0.6,
+      "median_speedup": 1.57,
+      "mean_target_only": 0.8643,
+      "mean_transfer": 0.8651
+    },
+    "mc->rg": {
+      "source": "mc",
+      "target": "rg",
+      "gens": 100,
+      "n": 8,
+      "mean_gain": 0.0017,
+      "std_gain": 0.002,
+      "pct_positive": 0.88,
+      "median_speedup": 1.0,
+      "mean_target_only": 0.8707,
+      "mean_transfer": 0.8724
+    },
+    "rg->mc_g100": {
+      "source": "rg",
+      "target": "mc",
+      "gens": 100,
+      "n": 10,
+      "mean_gain": 0.0042,
+      "std_gain": 0.0146,
+      "pct_positive": 0.6,
+      "median_speedup": 1.8,
+      "mean_target_only": 0.8613,
+      "mean_transfer": 0.8655
+    },
+    "_note": "Seed-averaged warm-start transfer (Mode 1). 'gain' = transfer_final - target_only_final Pearson; 'pct_positive' = fraction of seeds with gain>0; 'median_speedup' = median ratio of generations to reach 99% of cold-start final fitness. Reproductions by the Python companion; see README for the integrity note."
+  }
+}

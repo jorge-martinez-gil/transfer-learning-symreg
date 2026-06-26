@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tlsymreg"
+version = "0.1.0"
+description = "Transfer learning for semantic similarity measures via symbolic regression — Python companion to Martinez-Gil & Chaves-Gonzalez (2023)."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [
+  { name = "Jorge Martinez-Gil" },
+]
+keywords = [
+  "semantic similarity",
+  "symbolic regression",
+  "transfer learning",
+  "evolutionary computation",
+  "genetic programming",
+  "grammatical evolution",
+  "semantic textual similarity",
+  "interpretable machine learning",
+  "natural language processing",
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Intended Audience :: Science/Research",
+]
+dependencies = [
+  "numpy>=1.20",
+]
+
+[project.optional-dependencies]
+viz = ["matplotlib>=3.4"]
+test = ["pytest>=7.0"]
+
+[project.scripts]
+tlsymreg = "tlsymreg.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/jorge-martinez-gil/transfer-learning-symreg"
+Paper = "https://doi.org/10.3233/JIFS-230141"
+
+[tool.setuptools.packages.find]
+where = ["src"]

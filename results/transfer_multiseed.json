@@ -1,0 +1,39 @@
+{
+  "rg->mc": {
+    "source": "rg",
+    "target": "mc",
+    "gens": 120,
+    "n": 10,
+    "mean_gain": 0.0008,
+    "std_gain": 0.0109,
+    "pct_positive": 0.6,
+    "median_speedup": 1.57,
+    "mean_target_only": 0.8643,
+    "mean_transfer": 0.8651
+  },
+  "mc->rg": {
+    "source": "mc",
+    "target": "rg",
+    "gens": 100,
+    "n": 8,
+    "mean_gain": 0.0017,
+    "std_gain": 0.002,
+    "pct_positive": 0.88,
+    "median_speedup": 1.0,
+    "mean_target_only": 0.8707,
+    "mean_transfer": 0.8724
+  },
+  "rg->mc_g100": {
+    "source": "rg",
+    "target": "mc",
+    "gens": 100,
+    "n": 10,
+    "mean_gain": 0.0042,
+    "std_gain": 0.0146,
+    "pct_positive": 0.6,
+    "median_speedup": 1.8,
+    "mean_target_only": 0.8613,
+    "mean_transfer": 0.8655
+  },
+  "_note": "Seed-averaged warm-start transfer (Mode 1). 'gain' = transfer_final - target_only_final Pearson; 'pct_positive' = fraction of seeds with gain>0; 'median_speedup' = median ratio of generations to reach 99% of cold-start final fitness. Reproductions by the Python companion; see README for the integrity note."
+}
